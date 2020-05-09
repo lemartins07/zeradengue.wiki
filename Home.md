@@ -26,3 +26,7 @@ Organização e preparação|	RUP e Metodologias Ágeis explicadas no documento 
 Execução do trabalho do projeto | Metodologias Ágeis explicadas no documento de abordagem|	Adaptativo
 Encerramento do projeto|Metodologias Ágeis explicadas no documento de abordagem|Adaptativo
 
+## 2.2 Descrição dos Ciclos de Vida
+### 2.2.1 Adaptativo
+
+“Em um ciclo de vida adaptativo, o produto é desenvolvido através de múltiplas iterações e um escopo detalhado é definido para cada iteração somente no início da mesma.” (PMBOK 5º Edição Pg. 38, 2013
