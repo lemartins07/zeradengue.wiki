@@ -19,9 +19,10 @@ Todos os ciclos de vida podem ser mapeados para a estrutura genérica abaixo (PM
 
 No presente projeto, a equipe utilizará com dois ciclos de vida: Iterativo e incremental e adaptativo. Onde pode ser visto na tabela 1 como cada ciclo de vida se aplicará na estrutura genérica citada.
 
-Parte genérica do ciclo de vida	Metodologia	Ciclo de vida utilizado
-Início do projeto	RUP	Iterativo e Incremental
-Organização e preparação	RUP e Metodologias Ágeis explicadas no documento de abordagem	Iterativo e Incremental, Adaptativo
-Execução do trabalho do projeto	Metodologias Ágeis explicadas no documento de abordagem	Adaptativo
-Encerramento do projeto	Metodologias Ágeis explicadas no documento de abordagem	Adaptativo
+Parte genérica do ciclo de vida |Metodologia |Ciclo de vida utilizado 
+--------------------------------|------------|--------------------------
+Início do projeto|RUP | Iterativo e Incremental
+Organização e preparação|	RUP e Metodologias Ágeis explicadas no documento de abordagem| Iterativo e Incremental, Adaptativo
+Execução do trabalho do projeto | Metodologias Ágeis explicadas no documento de abordagem|	Adaptativo
+Encerramento do projeto|Metodologias Ágeis explicadas no documento de abordagem|Adaptativo
 
